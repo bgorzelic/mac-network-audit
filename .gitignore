@@ -1,0 +1,3 @@
+# Results describe a private network. Never commit them.
+runs/
+.DS_Store
